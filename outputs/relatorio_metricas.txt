@@ -1,0 +1,12 @@
+[grupo_1 | 10_diretivas] N=25 | K=[5, 10, 15, 20, 25] | oficial=of_10_score
+[grupo_1 | 13_diretivas] N=25 | K=[5, 10, 15, 20, 25] | oficial=of_13_score
+[grupo_2 | 10_diretivas] N=40 | K=[5, 10, 15, 20, 25, 30, 35, 40] | oficial=of_10_score
+[grupo_2 | 13_diretivas] N=40 | K=[5, 10, 15, 20, 25, 30, 35, 40] | oficial=of_13_score
+[grupo_3 | 10_diretivas] N=52 | K=[5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 52] | oficial=of_10_score
+[grupo_3 | 13_diretivas] N=52 | K=[5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 52] | oficial=of_13_score
+[todos | 10_diretivas] N=117 | K=[5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 117] | oficial=of_10_score
+[todos | 13_diretivas] N=117 | K=[5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 95, 100, 105, 110, 115, 117] | oficial=of_13_score
+Gerado: outputs\munagro_metricas_grupo_1.xlsx
+Gerado: outputs\munagro_metricas_grupo_2.xlsx
+Gerado: outputs\munagro_metricas_grupo_3.xlsx
+Gerado: outputs\munagro_metricas_todos.xlsx
